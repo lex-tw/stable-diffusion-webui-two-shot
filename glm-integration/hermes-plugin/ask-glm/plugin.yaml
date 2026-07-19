@@ -1,0 +1,13 @@
+name: ask-glm
+version: 1.0.0
+description: >
+  把子任務委派給 NVIDIA 免費的 GLM-5.2（神殿：NVIDIA NIM）。
+  讓冒險者把大量但不需主模型親自處理的工作（摘要、翻譯、產生樣板碼、
+  批次分類、草稿）丟給免費模型，省下主模型的魔力（token）。
+provides_tools:
+  - ask_glm
+requires_env:
+  - name: NVIDIA_API_KEY
+    description: "NVIDIA NIM 免費 API 金鑰（nvapi-... 開頭）"
+    url: "https://build.nvidia.com/"
+    secret: true

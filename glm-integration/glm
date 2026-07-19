@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# glm — 方便的入口，直接轉呼叫 glm_client.py。
+# 把這個資料夾加進 PATH 後，就能在任何地方用 `glm "..."`。
+exec python3 "$(dirname "$(readlink -f "$0")")/glm_client.py" "$@"
